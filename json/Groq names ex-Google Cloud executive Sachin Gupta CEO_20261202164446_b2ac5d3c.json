@@ -1,0 +1,34 @@
+{
+  "story_id": "Groq names ex-Google Cloud executive Sachin Gupta CEO_20261202164446_b2ac5d3c",
+  "metadata": {
+    "title": "Groq names ex-Google Cloud executive Sachin Gupta CEO",
+    "timestamp": "2026-12-02T16:45:06.944397",
+    "url": "https://ground.news/article/groq-reportedly-names-new-ceo-after-nvidia-licensing-deal-and-leadership-shake-up"
+  },
+  "bias_distribution": {
+    "total_sources": "Search",
+    "leaning_left": "",
+    "center": "Right",
+    "leaning_right": ""
+  },
+  "sources": [
+    {
+      "news_title": "After Nearly Yearlong Search, Groq Names Google Veteran As CEO",
+      "news_link": "https://www.forbes.com/sites/giacomotognini/2026/12/02/exclusive-nvidia-backed-ai-cloud-groq-names-google-veteran-as-ceo",
+      "bias": "Center",
+      "text": null
+    },
+    {
+      "news_title": "Groq names ex-Google Cloud executive Sachin Gupta CEO",
+      "news_link": "https://www.reuters.com/technology/groq-names-ex-google-cloud-executive-sachin-gupta-ceo-2026-12-02",
+      "bias": "Center",
+      "text": null
+    },
+    {
+      "news_title": "Groq reportedly names new CEO after NVIDIA licensing deal and leadership shake-up",
+      "news_link": "https://cryptobriefing.com/groq-names-anshul-gupta-ceo",
+      "bias": "unknown",
+      "text": "Groq reportedly names new CEO after NVIDIA licensing deal and leadership shake-up\nThe Nvidia-backed AI inference company appears set for another leadership change, though the appointment has not been corroborated beyond a post on X\nGroq, the AI chip and cloud company backed by Nvidia, has reportedly named former Google executive Sachin Gupta as its chief executive. The news surfaced in a post on X.\nThere is one important caveat. Research into Groq’s public records and company profiles found no credible documentation of Gupta’s appointment or of any role he holds at the firm.\nWhat we know about the move\nThe X post was brief. It said Nvidia-backed Groq had named former Google executive Gupta as CEO.\nIt gave no start date and no details about Gupta’s past role at Google. It also did not say who he would replace.\nGroq has not confirmed the appointment in the materials available. Investors and customers should treat the change as reported, not settled, until the company says so itself.\nA company that keeps reshuffling its top ranks\nGroq was founded in 2016 by Jonathan Ross and a group of co-founders. The company focuses on AI inference, which is the step where a trained model actually answers questions or produces output.\nThe company’s biggest turning point came in December 2025. Groq signed a non-exclusive licensing deal with Nvidia, reportedly valued at approximately $20 billion.\nAI, tech, and the markets they move—in one daily briefing.\nDaily. Free. Join 34,000+ readers across crypto, finance, and policy.\nThe deal came with a talent transfer. Ross, who had been running Groq, moved to Nvidia along with other key staff.\nGroq said firmly that it would keep operating as an independent company under new leadership. Simon Edwards, who had been chief financial officer, was promoted to CEO after the restructuring.\nThe shuffling did not stop there. By mid-2026, company profiles listed Adam Winter as CEO, Alex Davis as chairman and Alan Rice as chief operating officer.\nSo the reported Gupta appointment would arrive on top of a leadership history that already includes Ross, Edwards and Winter.\nThe business behind the boardroom\nAmid the executive turnover, Groq has kept raising money. The company brought in $650 million in mid-2026 to expand its AI inference cloud.\nThat cloud, called GroqCloud, lets developers run AI models on Groq’s hardware without buying chips themselves. The company says it now serves millions of developers through the platform.\nThat positioning puts Groq in an interesting spot. Its most important partner, Nvidia, is also the dominant force in AI chips, and now holds a license to Groq’s technology and employs its founder.\nWhat this means for Groq\nThe first thing to watch is official confirmation. Groq has not publicly verified Gupta’s appointment in the available record, and the company’s existing profiles point to other executives.\nThe second is clarity on titles. If Gupta is taking over, the market will want to know what happens to Winter, Edwards and the rest of the current leadership bench.\nDisclosure: This article was edited by Diego Almada Lopez. For more information on how we create and review content, see our Editorial Policy."
+    }
+  ]
+}
